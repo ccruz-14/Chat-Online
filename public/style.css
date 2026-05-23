@@ -1,0 +1,134 @@
+:root {
+    --bg-color: #f0f2f5;
+    --primary-color: #4a90e2;
+    --text-color: #333;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Pantalla de Login */
+#login-screen {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+#login-screen h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+#username-input {
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#join-btn {
+    width: 88%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#join-btn:hover {
+    background-color: #357abd;
+}
+
+/* Pantalla de Chat */
+#chat-screen {
+    width: 95%;
+    max-width: 900px;
+    height: 85vh;
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+#messages {
+    flex: 1;
+    list-style-type: none;
+    margin: 0;
+    padding: 20px;
+    overflow-y: auto;
+    background: #fafafa;
+}
+
+#messages li {
+    padding: 12px 18px;
+    margin-bottom: 12px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    line-height: 1.4;
+    max-width: 80%;
+    word-wrap: break-word;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Input de Mensajes */
+#form {
+    background: #fff;
+    padding: 20px;
+    display: flex;
+    border-top: 1px solid #eee;
+}
+
+#input {
+    flex: 1;
+    border: 2px solid #eee;
+    padding: 15px;
+    border-radius: 30px;
+    outline: none;
+    font-size: 16px;
+    transition: border 0.3s;
+}
+
+#input:focus {
+    border-color: var(--primary-color);
+}
+
+#form button {
+    background: var(--primary-color);
+    border: none;
+    padding: 0 25px;
+    margin-left: 10px;
+    border-radius: 30px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#form button:hover {
+    background: #357abd;
+}

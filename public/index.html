@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat Distribuido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login-screen">
+        <h2>Ingresa tu nombre de usuario</h2>
+        <input type="text" id="username-input" placeholder="Nombre..." maxlength="15">
+        <button id="join-btn">Entrar al Chat</button>
+    </div>
+
+    <div id="chat-screen" style="display:none;">
+        <ul id="messages"></ul>
+        <form id="form" action="">
+            <input id="input" autocomplete="off" placeholder="Escribe un mensaje..." /><button>Enviar</button>
+        </form>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
